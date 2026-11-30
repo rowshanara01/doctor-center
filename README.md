@@ -14,7 +14,7 @@ Write a short overview of what this project does and why it exists.
 |------------|-------|
 | JavaScript | 100%  |
 
-## Getting Started
+#### Getting Started
 
 ### Prerequisites
 
