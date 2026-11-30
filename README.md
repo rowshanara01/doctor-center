@@ -16,7 +16,7 @@ Write a short overview of what this project does and why it exists.
 
 #### Getting Started ####
 
-### Prerequisites ####
+#### Prerequisites ####
 
 - [Node.js](https://nodejs.org/) (v16 or later)
 - npm or yarn
