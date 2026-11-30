@@ -40,7 +40,7 @@ npm install
 npm start
 ```
 
-#### Project Structure
+#### Project Structure ####
 
 ```
 your-repo-name/
