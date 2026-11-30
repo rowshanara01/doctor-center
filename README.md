@@ -4,7 +4,7 @@
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-100%25-F7DF1E?logo=javascript&logoColor=black)
 
-#### About
+#### About ####
 
 Write a short overview of what this project does and why it exists.
 
