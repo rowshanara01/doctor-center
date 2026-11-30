@@ -24,7 +24,7 @@ Write a short overview of what this project does and why it exists.
 #### Installation ####
 
 ```bash
-#### Clone the repository
+#### Clone the repository ####
 git clone https://github.com/rowshanara01/your-repo-name.git
 
 # Go to the project folder
