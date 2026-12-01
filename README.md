@@ -55,7 +55,7 @@ Contributions, issues and feature requests are welcome. Feel free to open an iss
 
 #### Contributors ####
 
-- **[rowshanara01](https://github.com/rowshanara01)** – Rowshanara Akhter
+- **** [rowshanara01](https://github.com/rowshanara01)** – Rowshanara Akhter ****
 
 #### License ####
 
